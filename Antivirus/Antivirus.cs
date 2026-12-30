@@ -22,6 +22,9 @@ using System.Text.RegularExpressions;
 using System.Threading;
 using Microsoft.Win32;
 
+[assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
+[assembly: System.Reflection.AssemblyVersion("0.0.1.0")]
+
 namespace AntivirusProtection
 {
     #region Configuration and State
